@@ -2,9 +2,9 @@
 
 <div align="center">
 
-![Descomplica VNT 4.0](https://img.shields.io/badge/Descomplica-VNT%204.0-6C3CE9?style=for-the-badge&logo=readthedocs&logoColor=white)
-![Módulo 01](https://img.shields.io/badge/Módulo-01%20·%20Lógica-8B5CF6?style=for-the-badge)
-![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Descomplica VNT 4.0](https://img.shields.io/badge/Descomplica-VNT%204.0-D946EF?style=for-the-badge&labelColor=A855F7&logo=readthedocs&logoColor=white)
+![Módulo 01](https://img.shields.io/badge/Módulo-01%20·%20Lógica-F472B6?style=for-the-badge&labelColor=D946EF)
+![Node.js](https://img.shields.io/badge/Node.js-20%2B-F472B6?style=for-the-badge&labelColor=A855F7&logo=nodedotjs&logoColor=white)
 
 **Variáveis • Condicionais • Repetição • Funções • Arrays • Ordenação**
 
@@ -50,108 +50,6 @@ Troque o caminho pelo exercício que quiser rodar.
 Esta seção é atualizada automaticamente por um [GitHub Action](../.github/workflows/progresso.yml) a cada push: o [script](../scripts/update-progress.js) confere quais exercícios já existem na pasta e marca o checklist.
 
 <!-- progresso:inicio -->
-**1 de 34 exercícios concluídos**
-
-| Aula | Progresso | Status |
-|------|-----------|--------|
-| [01 · Introdução à Lógica de Programação](#01--introdução-à-lógica-de-programação) | 🟪⬜⬜⬜⬜ 1/5 | ![em andamento](https://img.shields.io/badge/em%20andamento-A855F7?style=flat-square) |
-| [02 · Estrutura Condicional](#02--estrutura-condicional) | ⬜⬜⬜⬜⬜⬜ 0/6 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [03 · Estrutura de Repetição](#03--estrutura-de-repetição) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [04 · Funções](#04--funções) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [05 · Arrays (Vetores e Matrizes)](#05--arrays-vetores-e-matrizes) | ⬜⬜⬜⬜ 0/4 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [06 · Encontrando o Menor Valor](#06--encontrando-o-menor-valor) | ⬜⬜⬜⬜ 0/4 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [07 · Selecionando e Ordenando](#07--selecionando-e-ordenando) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [08 · Projeto Final: Jogo da Velha](08-projeto-final/) | ⬜ 0/1 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-
-### 01 · Introdução à Lógica de Programação
-
-<details open>
-<summary>Ver exercícios · 1/5</summary>
-
-- [x] [Média de três notas com o nome do aluno](01-introducao-logica/01-media-aluno.js)
-- [ ] Área e perímetro do círculo
-- [ ] Fahrenheit para Celsius
-- [ ] Comparações entre três valores
-- [ ] Desafio: triângulo, existe? Qual o tipo?
-
-</details>
-
-### 02 · Estrutura Condicional
-
-<details open>
-<summary>Ver exercícios · 0/6</summary>
-
-- [ ] Par ou ímpar para números positivos
-- [ ] Aprovação de financiamento
-- [ ] Situação do aluno
-- [ ] Programa Solidário
-- [ ] Cálculo do IMC
-- [ ] Desafio: três valores em ordens diferentes
-
-</details>
-
-### 03 · Estrutura de Repetição
-
-<details open>
-<summary>Ver exercícios · 0/5</summary>
-
-- [ ] Número primo
-- [ ] Senha até acertar
-- [ ] Quadrante de vários pontos
-- [ ] Pesquisa de produtos
-- [ ] Evolução do salário de 2018 a 2023
-
-</details>
-
-### 04 · Funções
-
-<details open>
-<summary>Ver exercícios · 0/5</summary>
-
-- [ ] Par ou ímpar com função
-- [ ] Fatorial com recursão
-- [ ] Sequência de Fibonacci
-- [ ] Tabuada de 1 a 10
-- [ ] Três números em ordem decrescente
-
-</details>
-
-### 05 · Arrays (Vetores e Matrizes)
-
-<details open>
-<summary>Ver exercícios · 0/4</summary>
-
-- [ ] Média da turma e alunos acima dela
-- [ ] Tabela de campeonato com ida e volta
-- [ ] Somas em uma matriz 3x3
-- [ ] Matriz sem negativos
-
-</details>
-
-### 06 · Encontrando o Menor Valor
-
-<details open>
-<summary>Ver exercícios · 0/4</summary>
-
-- [ ] Professor com maior salário
-- [ ] Estatísticas de 50 números aleatórios
-- [ ] Alturas e médias por sexo
-- [ ] Lucro das mercadorias
-
-</details>
-
-### 07 · Selecionando e Ordenando
-
-<details open>
-<summary>Ver exercícios · 0/5</summary>
-
-- [ ] Vetor em ordem crescente
-- [ ] Crescente e decrescente
-- [ ] Jogo da Mega-Sena
-- [ ] 20 aleatórios de 0 a 1000
-- [ ] 7 aleatórios de −200 a 200
-
-</details>
 <!-- progresso:fim -->
 
 ---
