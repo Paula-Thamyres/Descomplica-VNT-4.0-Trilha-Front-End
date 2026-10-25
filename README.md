@@ -98,4 +98,50 @@ A lista completa de exercícios de cada módulo está no README da pasta do mód
   <img src="https://img.shields.io/badge/Aprendizado-EC4899?style=for-the-badge" alt="Aprendizado" />
 </p>
 
-Depois de resolver o que foi pedido, testo o código com entradas que deveriam dar
+Depois de resolver o que foi pedido, testo o código com entradas que deveriam dar errado e ajusto até ele se comportar bem em todas elas. Só depois disso o exercício entra no repositório.
+
+---
+
+## Padrões de código
+
+- ES Modules (`import`) e `async/await`
+- `const` por padrão, `let` só quando o valor muda
+- Regras em constantes com nome (`MIN_GRADE`, `MAX_GRADE`), sem números soltos no código
+- Cálculos em funções puras, separados da leitura e da escrita no terminal
+- Validação de toda entrada do usuário, pedindo de novo quando o valor é inválido
+- Nomes de variáveis e funções em inglês, mensagens para o usuário em português
+- Commits no padrão [Conventional Commits](https://www.conventionalcommits.org/pt-br/), em português
+- Progresso dos módulos atualizado automaticamente por um GitHub Action
+
+---
+
+## Organização do repositório
+
+```text
+Descomplica-VNT-4.0-Trilha-Front-End/
+├── .github/workflows/        (automação do progresso)
+├── 01-logica-de-programacao/
+│   ├── 01-introducao-logica/
+│   ├── 02-estrutura-condicional/
+│   ├── 03-estrutura-repeticao/
+│   ├── 04-funcoes/
+│   ├── 05-arrays/
+│   ├── 06-menor-valor/
+│   ├── 07-ordenacao/
+│   ├── 08-projeto-final/
+│   ├── exercicios.json
+│   └── README.md
+├── 02-introducao-web/        (em breve)
+├── 03-javascript/            (em breve)
+├── scripts/                  (script do progresso)
+├── package.json
+└── README.md
+```
+
+---
+
+<div align="center">
+
+Desenvolvido por **Paula Femina** · [GitHub](https://github.com/Paula-Thamyres)
+
+</div>
