@@ -1,189 +1,84 @@
-# Módulo 01 · Lógica de Programação para Web
-
-<div align="center">
-
-![Descomplica VNT 4.0](https://img.shields.io/badge/Descomplica-VNT%204.0-D946EF?style=for-the-badge&labelColor=A855F7&logo=readthedocs&logoColor=white)
-![Módulo 01](https://img.shields.io/badge/Módulo-01%20·%20Lógica-F472B6?style=for-the-badge&labelColor=D946EF)
-![Node.js](https://img.shields.io/badge/Node.js-22%2B-F472B6?style=for-the-badge&labelColor=A855F7&logo=nodedotjs&logoColor=white)
-
-**Variáveis • Condicionais • Repetição • Funções • Arrays • Ordenação**
-
-</div>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,git,github,vscode&theme=dark" alt="Tecnologias usadas no módulo" />
-</p>
-
----
-
-## Sobre
-
-Aqui estão os exercícios do curso de lógica, refeitos com JavaScript moderno.
-
-Primeiro resolvo o que foi pedido. Depois me pergunto o que pode quebrar a lógica: entrada vazia, texto no lugar de número, valor fora da faixa, divisão por zero. E trato esses casos no código.
-
----
-
-## Índice
-
-- [Como rodar](#como-rodar)
-- [Progresso](#progresso)
-- [Projeto final](#projeto-final)
-- [Organização da pasta](#organização-da-pasta)
-
----
-
-## Como rodar
-
-A partir da raiz do repositório, com **Node.js 20 ou superior**:
-
-```bash
-node 01-logica-de-programacao/01-introducao-logica/01-media-aluno.js
-```
-
-Troque o caminho pelo exercício que quiser rodar.
-
----
-
-## Progresso
-
-Esta seção é atualizada automaticamente por um [GitHub Action](../.github/workflows/progresso.yml) a cada push: o [script](../scripts/update-progress.js) confere quais exercícios já existem na pasta e marca o checklist.
-
-<!-- progresso:inicio -->
-**1 de 34 exercícios concluídos**
-
-| Aula | Progresso | Status |
-|------|-----------|--------|
-| [01 · Introdução à Lógica de Programação](#01--introdução-à-lógica-de-programação) | 🟪⬜⬜⬜⬜ 1/5 | ![em andamento](https://img.shields.io/badge/em%20andamento-A855F7?style=flat-square) |
-| [02 · Estrutura Condicional](#02--estrutura-condicional) | ⬜⬜⬜⬜⬜⬜ 0/6 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [03 · Estrutura de Repetição](#03--estrutura-de-repetição) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [04 · Funções](#04--funções) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [05 · Arrays (Vetores e Matrizes)](#05--arrays-vetores-e-matrizes) | ⬜⬜⬜⬜ 0/4 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [06 · Encontrando o Menor Valor](#06--encontrando-o-menor-valor) | ⬜⬜⬜⬜ 0/4 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [07 · Selecionando e Ordenando](#07--selecionando-e-ordenando) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-| [08 · Projeto Final: Jogo da Velha](08-projeto-final/) | ⬜ 0/1 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
-
-### 01 · Introdução à Lógica de Programação
-
-<details open>
-<summary>Ver exercícios · 1/5</summary>
-
-- [x] [Média de três notas com o nome do aluno](01-introducao-logica/01-media-aluno.js)
-- [ ] Área e perímetro do círculo
-- [ ] Fahrenheit para Celsius
-- [ ] Comparações entre três valores
-- [ ] Desafio: triângulo, existe? Qual o tipo?
-
-</details>
-
-### 02 · Estrutura Condicional
-
-<details open>
-<summary>Ver exercícios · 0/6</summary>
-
-- [ ] Par ou ímpar para números positivos
-- [ ] Aprovação de financiamento
-- [ ] Situação do aluno
-- [ ] Programa Solidário
-- [ ] Cálculo do IMC
-- [ ] Desafio: três valores em ordens diferentes
-
-</details>
-
-### 03 · Estrutura de Repetição
-
-<details open>
-<summary>Ver exercícios · 0/5</summary>
-
-- [ ] Número primo
-- [ ] Senha até acertar
-- [ ] Quadrante de vários pontos
-- [ ] Pesquisa de produtos
-- [ ] Evolução do salário de 2018 a 2023
-
-</details>
-
-### 04 · Funções
-
-<details open>
-<summary>Ver exercícios · 0/5</summary>
-
-- [ ] Par ou ímpar com função
-- [ ] Fatorial com recursão
-- [ ] Sequência de Fibonacci
-- [ ] Tabuada de 1 a 10
-- [ ] Três números em ordem decrescente
-
-</details>
-
-### 05 · Arrays (Vetores e Matrizes)
-
-<details open>
-<summary>Ver exercícios · 0/4</summary>
-
-- [ ] Média da turma e alunos acima dela
-- [ ] Tabela de campeonato com ida e volta
-- [ ] Somas em uma matriz 3x3
-- [ ] Matriz sem negativos
-
-</details>
-
-### 06 · Encontrando o Menor Valor
-
-<details open>
-<summary>Ver exercícios · 0/4</summary>
-
-- [ ] Professor com maior salário
-- [ ] Estatísticas de 50 números aleatórios
-- [ ] Alturas e médias por sexo
-- [ ] Lucro das mercadorias
-
-</details>
-
-### 07 · Selecionando e Ordenando
-
-<details open>
-<summary>Ver exercícios · 0/5</summary>
-
-- [ ] Vetor em ordem crescente
-- [ ] Crescente e decrescente
-- [ ] Jogo da Mega-Sena
-- [ ] 20 aleatórios de 0 a 1000
-- [ ] 7 aleatórios de −200 a 200
-
-</details>
-<!-- progresso:fim -->
-
----
-
-## Projeto final
-
-**[Jogo da Velha](08-projeto-final/)**: simula as jogadas e mostra o resultado, com vitória na horizontal, na vertical ou na diagonal, ou empate. Reúne e aplica o que foi trabalhado ao longo do módulo.
-
----
-
-## Organização da pasta
-
-```text
-01-logica-de-programacao/
-├── 01-introducao-logica/
-├── 02-estrutura-condicional/
-├── 03-estrutura-repeticao/
-├── 04-funcoes/
-├── 05-arrays/
-├── 06-menor-valor/
-├── 07-ordenacao/
-├── 08-projeto-final/
-├── exercicios.json
-└── README.md
-```
-
----
-
-<div align="center">
-
-[Voltar para o README principal](../README.md)
-
-Desenvolvido por **Paula Femina** · [GitHub](https://github.com/Paula-Thamyres)
-
-</div>
+{
+  "lessons": [
+    {
+      "title": "01 · Introdução à Lógica de Programação",
+      "folder": "01-introducao-logica",
+      "exercises": [
+        { "title": "Média de três notas com o nome do aluno", "file": "01-media-aluno.js" },
+        { "title": "Área e perímetro do círculo", "file": "02-circulo-area-perimetro.js" },
+        { "title": "Fahrenheit para Celsius", "file": "03-fahrenheit-celsius.js" },
+        { "title": "Comparações entre três valores", "file": "04-comparacao-valores.js" },
+        { "title": "Desafio: triângulo, existe? Qual o tipo?", "file": "desafio-triangulo.js" }
+      ]
+    },
+    {
+      "title": "02 · Estrutura Condicional",
+      "folder": "02-estrutura-condicional",
+      "exercises": [
+        { "title": "Par ou ímpar para números positivos", "file": "01-par-ou-impar.js" },
+        { "title": "Aprovação de financiamento", "file": "02-financiamento.js" },
+        { "title": "Situação do aluno", "file": "03-situacao-aluno.js" },
+        { "title": "Programa Solidário", "file": "04-programa-solidario.js" },
+        { "title": "Cálculo do IMC", "file": "05-imc.js" },
+        { "title": "Desafio: três valores em ordens diferentes", "file": "desafio-ordenacao-tres-valores.js" }
+      ]
+    },
+    {
+      "title": "03 · Estrutura de Repetição",
+      "folder": "03-estrutura-repeticao",
+      "exercises": [
+        { "title": "Número primo", "file": "01-numero-primo.js" },
+        { "title": "Senha até acertar", "file": "02-validacao-senha.js" },
+        { "title": "Quadrante de vários pontos", "file": "03-quadrantes.js" },
+        { "title": "Pesquisa de produtos", "file": "04-pesquisa-produtos.js" },
+        { "title": "Evolução do salário de 2018 a 2023", "file": "05-reajuste-salarial.js" }
+      ]
+    },
+    {
+      "title": "04 · Funções",
+      "folder": "04-funcoes",
+      "exercises": [
+        { "title": "Par ou ímpar com função", "file": "01-par-ou-impar.js" },
+        { "title": "Fatorial com recursão", "file": "02-fatorial.js" },
+        { "title": "Sequência de Fibonacci", "file": "03-fibonacci.js" },
+        { "title": "Tabuada de 1 a 10", "file": "04-tabuada.js" },
+        { "title": "Três números em ordem decrescente", "file": "05-ordem-decrescente.js" }
+      ]
+    },
+    {
+      "title": "05 · Arrays (Vetores e Matrizes)",
+      "folder": "05-arrays",
+      "exercises": [
+        { "title": "Média da turma e alunos acima dela", "file": "01-media-turma.js" },
+        { "title": "Tabela de campeonato com ida e volta", "file": "02-tabela-campeonato.js" },
+        { "title": "Somas em uma matriz 3x3", "file": "03-somas-matriz.js" },
+        { "title": "Matriz sem negativos", "file": "04-matriz-sem-negativos.js" }
+      ]
+    },
+    {
+      "title": "06 · Encontrando o Menor Valor",
+      "folder": "06-menor-valor",
+      "exercises": [
+        { "title": "Professor com maior salário", "file": "01-maior-salario.js" },
+        { "title": "Estatísticas de 50 números aleatórios", "file": "02-estatisticas-aleatorias.js" },
+        { "title": "Alturas e médias por sexo", "file": "03-alturas.js" },
+        { "title": "Lucro das mercadorias", "file": "04-lucro-mercadorias.js" }
+      ]
+    },
+    {
+      "title": "07 · Selecionando e Ordenando",
+      "folder": "07-ordenacao",
+      "exercises": [
+        { "title": "Vetor em ordem crescente", "file": "01-ordenar-vetor.js" },
+        { "title": "Crescente e decrescente", "file": "02-crescente-decrescente.js" },
+        { "title": "Jogo da Mega-Sena", "file": "03-mega-sena.js" },
+        { "title": "20 aleatórios de 0 a 1000", "file": "04-ordenar-0-a-1000.js" },
+        { "title": "7 aleatórios de −200 a 200", "file": "05-ordenar-negativos.js" }
+      ]
+    }
+  ],
+  "finalProject": {
+    "title": "08 · Projeto Final: Jogo da Velha",
+    "folder": "08-projeto-final"
+  }
+}
