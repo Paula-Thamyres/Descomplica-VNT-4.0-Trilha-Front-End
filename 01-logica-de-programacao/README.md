@@ -65,7 +65,7 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 
 ### 01 · Introdução à Lógica de Programação
 
-<details>
+<details open>
 <summary>Ver exercícios · 1/5</summary>
 
 - [x] [Média de três notas com o nome do aluno](01-introducao-logica/01-media-aluno.js)
@@ -78,7 +78,7 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 
 ### 02 · Estrutura Condicional
 
-<details>
+<details open>
 <summary>Ver exercícios · 0/6</summary>
 
 - [ ] Par ou ímpar para números positivos
@@ -92,7 +92,7 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 
 ### 03 · Estrutura de Repetição
 
-<details>
+<details open>
 <summary>Ver exercícios · 0/5</summary>
 
 - [ ] Número primo
@@ -105,7 +105,7 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 
 ### 04 · Funções
 
-<details>
+<details open>
 <summary>Ver exercícios · 0/5</summary>
 
 - [ ] Par ou ímpar com função
@@ -118,7 +118,7 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 
 ### 05 · Arrays (Vetores e Matrizes)
 
-<details>
+<details open>
 <summary>Ver exercícios · 0/4</summary>
 
 - [ ] Média da turma e alunos acima dela
@@ -130,7 +130,7 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 
 ### 06 · Encontrando o Menor Valor
 
-<details>
+<details open>
 <summary>Ver exercícios · 0/4</summary>
 
 - [ ] Professor com maior salário
@@ -142,7 +142,7 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 
 ### 07 · Selecionando e Ordenando
 
-<details>
+<details open>
 <summary>Ver exercícios · 0/5</summary>
 
 - [ ] Vetor em ordem crescente
