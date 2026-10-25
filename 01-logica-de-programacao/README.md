@@ -54,14 +54,14 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 
 | Aula | Progresso | Status |
 |------|-----------|--------|
-| [01 · Introdução à Lógica de Programação](#01--introdução-à-lógica-de-programação) | `▰▱▱▱▱` 1/5 | ![em andamento](https://img.shields.io/badge/em%20andamento-7C3AED?style=flat-square) |
-| [02 · Estrutura Condicional](#02--estrutura-condicional) | `▱▱▱▱▱▱` 0/6 | ![a fazer](https://img.shields.io/badge/a%20fazer-4B5563?style=flat-square) |
-| [03 · Estrutura de Repetição](#03--estrutura-de-repetição) | `▱▱▱▱▱` 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-4B5563?style=flat-square) |
-| [04 · Funções](#04--funções) | `▱▱▱▱▱` 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-4B5563?style=flat-square) |
-| [05 · Arrays (Vetores e Matrizes)](#05--arrays-vetores-e-matrizes) | `▱▱▱▱` 0/4 | ![a fazer](https://img.shields.io/badge/a%20fazer-4B5563?style=flat-square) |
-| [06 · Encontrando o Menor Valor](#06--encontrando-o-menor-valor) | `▱▱▱▱` 0/4 | ![a fazer](https://img.shields.io/badge/a%20fazer-4B5563?style=flat-square) |
-| [07 · Selecionando e Ordenando](#07--selecionando-e-ordenando) | `▱▱▱▱▱` 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-4B5563?style=flat-square) |
-| [08 · Projeto Final: Jogo da Velha](08-projeto-final/) | `▱` 0/1 | ![a fazer](https://img.shields.io/badge/a%20fazer-4B5563?style=flat-square) |
+| [01 · Introdução à Lógica de Programação](#01--introdução-à-lógica-de-programação) | 🟪⬜⬜⬜⬜ 1/5 | ![em andamento](https://img.shields.io/badge/em%20andamento-A855F7?style=flat-square) |
+| [02 · Estrutura Condicional](#02--estrutura-condicional) | ⬜⬜⬜⬜⬜⬜ 0/6 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
+| [03 · Estrutura de Repetição](#03--estrutura-de-repetição) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
+| [04 · Funções](#04--funções) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
+| [05 · Arrays (Vetores e Matrizes)](#05--arrays-vetores-e-matrizes) | ⬜⬜⬜⬜ 0/4 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
+| [06 · Encontrando o Menor Valor](#06--encontrando-o-menor-valor) | ⬜⬜⬜⬜ 0/4 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
+| [07 · Selecionando e Ordenando](#07--selecionando-e-ordenando) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
+| [08 · Projeto Final: Jogo da Velha](08-projeto-final/) | ⬜ 0/1 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
 
 ### 01 · Introdução à Lógica de Programação
 
