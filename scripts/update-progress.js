@@ -9,13 +9,13 @@ const CONFIG_FILE = 'exercicios.json';
 const README_FILE = 'README.md';
 const START_MARKER = '<!-- progresso:inicio -->';
 const END_MARKER = '<!-- progresso:fim -->';
-const BAR_FILLED = '▰';
-const BAR_EMPTY = '▱';
+const BAR_FILLED = '🟪';
+const BAR_EMPTY = '⬜';
 
 const STATUS_BADGES = {
-  done: '![concluído](https://img.shields.io/badge/conclu%C3%ADdo-4C1D95?style=flat-square)',
-  inProgress: '![em andamento](https://img.shields.io/badge/em%20andamento-7C3AED?style=flat-square)',
-  todo: '![a fazer](https://img.shields.io/badge/a%20fazer-4B5563?style=flat-square)',
+  done: '![concluído](https://img.shields.io/badge/conclu%C3%ADdo-F472B6?style=flat-square)',
+  inProgress: '![em andamento](https://img.shields.io/badge/em%20andamento-A855F7?style=flat-square)',
+  todo: '![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square)',
 };
 
 const isFile = async (filePath) => {
@@ -129,14 +129,14 @@ function renderProgress({ lessons, finalProject }) {
     const done = countDone(lesson.exercises);
     const total = lesson.exercises.length;
     lines.push(
-      `| [${lesson.title}](#${anchorFor(lesson.title)}) | \`${progressBar(done, total)}\` ${done}/${total} | ${statusBadge(done, total)} |`
+      `| [${lesson.title}](#${anchorFor(lesson.title)}) | ${progressBar(done, total)} ${done}/${total} | ${statusBadge(done, total)} |`
     );
   }
 
   if (finalProject) {
     const done = finalProject.done ? 1 : 0;
     lines.push(
-      `| [${finalProject.title}](${finalProject.folder}/) | \`${progressBar(done, 1)}\` ${done}/1 | ${statusBadge(done, 1)} |`
+      `| [${finalProject.title}](${finalProject.folder}/) | ${progressBar(done, 1)} ${done}/1 | ${statusBadge(done, 1)} |`
     );
   }
 
