@@ -1,27 +1,74 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,100:A78BFA&height=190&section=header&text=L%C3%B3gica%20de%20Programa%C3%A7%C3%A3o&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Descomplica%20VNT%204.0%20%C2%B7%20M%C3%B3dulo%2001&descSize=18&descAlignY=56" alt="Lógica de Programação · Descomplica VNT 4.0" />
-</p>
+# Módulo 01 · Lógica de Programação para Web
+
+<div align="center">
+
+![Descomplica VNT 4.0](https://img.shields.io/badge/Descomplica-VNT%204.0-6C3CE9?style=for-the-badge&logo=readthedocs&logoColor=white)
+![Módulo 01](https://img.shields.io/badge/Módulo-01%20·%20Lógica-2563EB?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+**Variáveis • Condicionais • Repetição • Funções • Arrays • Ordenação**
+
+</div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Descomplica-VNT%204.0-4C1D95?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Descomplica VNT 4.0" />
-  <img src="https://img.shields.io/badge/JavaScript-ES%20Modules-6D28D9?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-20%2B-7C3AED?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js 20+" />
-  <img src="https://img.shields.io/badge/exerc%C3%ADcios-34-8B5CF6?style=for-the-badge" alt="34 exercícios" />
+  <img src="https://skillicons.dev/icons?i=js,nodejs,git,github,vscode&theme=dark" alt="Tecnologias usadas no módulo" />
 </p>
 
-## Sobre o módulo
+---
 
-Exercícios do curso de lógica refeitos com JavaScript moderno. Primeiro resolvo o que foi pedido. Depois me pergunto o que pode quebrar a lógica (entrada vazia, texto no lugar de número, valor fora da faixa, divisão por zero) e trato esses casos no código.
+## Sobre
 
-Cada exercício mostra, na tabela, os casos que foram tratados.
+Aqui estão os exercícios do curso de lógica, refeitos com JavaScript moderno.
+
+Primeiro resolvo o que foi pedido. Depois me pergunto o que pode quebrar a lógica: entrada vazia, texto no lugar de número, valor fora da faixa, divisão por zero. E trato esses casos no código. Cada exercício mostra, na tabela, os casos que foram tratados.
+
+---
+
+## Índice
+
+- [Trilha do módulo](#trilha-do-módulo)
+- [Como rodar](#como-rodar)
+- [Exercícios](#exercícios)
+- [Projeto final](#projeto-final)
+- [Organização da pasta](#organização-da-pasta)
+
+---
+
+## Trilha do módulo
+
+```mermaid
+flowchart LR
+    A["Introdução"] --> B["Condicionais"]
+    B --> C["Repetição"]
+    C --> D["Funções"]
+    D --> E["Arrays"]
+    E --> F["Menor valor"]
+    F --> G["Ordenação"]
+    G --> H["Projeto final"]
+
+    style A fill:#6C3CE9,color:#fff
+    style B fill:#6C3CE9,color:#fff
+    style C fill:#2563EB,color:#fff
+    style D fill:#2563EB,color:#fff
+    style E fill:#F7DF1E,color:#000
+    style F fill:#F7DF1E,color:#000
+    style G fill:#F7DF1E,color:#000
+    style H fill:#10B981,color:#fff
+```
+
+---
 
 ## Como rodar
 
-A partir da raiz do repositório, com Node.js 20 ou superior:
+A partir da raiz do repositório, com **Node.js 20 ou superior**:
 
 ```bash
 node 01-logica-de-programacao/01-introducao-logica/01-media-aluno.js
 ```
+
+Troque o caminho pelo exercício que quiser rodar.
+
+---
 
 ## Exercícios
 
@@ -30,10 +77,10 @@ node 01-logica-de-programacao/01-introducao-logica/01-media-aluno.js
 
 <br>
 
-![entrada e saída](https://img.shields.io/badge/entrada%20e%20sa%C3%ADda-7C3AED?style=flat-square)
-![variáveis](https://img.shields.io/badge/vari%C3%A1veis-7C3AED?style=flat-square)
-![operadores](https://img.shields.io/badge/operadores-7C3AED?style=flat-square)
-![conversão de tipos](https://img.shields.io/badge/convers%C3%A3o%20de%20tipos-7C3AED?style=flat-square)
+![entrada e saída](https://img.shields.io/badge/entrada%20e%20sa%C3%ADda-6C3CE9?style=flat-square)
+![variáveis](https://img.shields.io/badge/vari%C3%A1veis-6C3CE9?style=flat-square)
+![operadores](https://img.shields.io/badge/operadores-6C3CE9?style=flat-square)
+![conversão de tipos](https://img.shields.io/badge/convers%C3%A3o%20de%20tipos-6C3CE9?style=flat-square)
 
 | # | Exercício | Casos tratados |
 |---|-----------|----------------|
@@ -50,10 +97,10 @@ node 01-logica-de-programacao/01-introducao-logica/01-media-aluno.js
 
 <br>
 
-![if / else](https://img.shields.io/badge/if%20%2F%20else-7C3AED?style=flat-square)
-![else if](https://img.shields.io/badge/else%20if-7C3AED?style=flat-square)
-![switch](https://img.shields.io/badge/switch-7C3AED?style=flat-square)
-![operadores lógicos](https://img.shields.io/badge/operadores%20l%C3%B3gicos-7C3AED?style=flat-square)
+![if / else](https://img.shields.io/badge/if%20%2F%20else-6C3CE9?style=flat-square)
+![else if](https://img.shields.io/badge/else%20if-6C3CE9?style=flat-square)
+![switch](https://img.shields.io/badge/switch-6C3CE9?style=flat-square)
+![operadores lógicos](https://img.shields.io/badge/operadores%20l%C3%B3gicos-6C3CE9?style=flat-square)
 
 | # | Exercício | Casos tratados |
 |---|-----------|----------------|
@@ -71,26 +118,7 @@ node 01-logica-de-programacao/01-introducao-logica/01-media-aluno.js
 
 <br>
 
-![while](https://img.shields.io/badge/while-7C3AED?style=flat-square)
-![do...while](https://img.shields.io/badge/do...while-7C3AED?style=flat-square)
-![for](https://img.shields.io/badge/for-7C3AED?style=flat-square)
-![contadores e acumuladores](https://img.shields.io/badge/contadores%20e%20acumuladores-7C3AED?style=flat-square)
-
-| # | Exercício | Casos tratados |
-|---|-----------|----------------|
-| 01 | [Número primo](03-estrutura-repeticao/01-numero-primo.js) | 0, 1, negativos e decimais |
-| 02 | [Senha até acertar](03-estrutura-repeticao/02-validacao-senha.js) | Espaços antes ou depois da senha |
-| 03 | [Quadrante de vários pontos](03-estrutura-repeticao/03-quadrantes.js) | Texto, ponto sobre um dos eixos |
-| 04 | [Pesquisa de produtos](03-estrutura-repeticao/04-pesquisa-produtos.js) | Código inválido, pesquisa encerrada sem nenhuma compra |
-| 05 | [Evolução do salário de 2018 a 2023](03-estrutura-repeticao/05-reajuste-salarial.js) | Arredondamento de centavos |
-
-</details>
-
-<details>
-<summary><strong>04 · Funções</strong></summary>
-
-<br>
-
-![parâmetros](https://img.shields.io/badge/par%C3%A2metros-7C3AED?style=flat-square)
-![return](https://img.shields.io/badge/return-7C3AED?style=flat-square)
-![arrow
+![while](https://img.shields.io/badge/while-2563EB?style=flat-square)
+![do...while](https://img.shields.io/badge/do...while-2563EB?style=flat-square)
+![for](https://img.shields.io/badge/for-2563EB?style=flat-square)
+![contadores e acumuladores](https://img.shields.io/badge/contadores%20e%20acumuladores-2563EB?style=fl
