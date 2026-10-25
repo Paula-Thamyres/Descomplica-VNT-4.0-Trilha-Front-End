@@ -1,0 +1,84 @@
+{
+  "lessons": [
+    {
+      "title": "01 · Introdução à Lógica de Programação",
+      "folder": "01-introducao-logica",
+      "exercises": [
+        { "title": "Média de três notas com o nome do aluno", "file": "01-media-aluno.js" },
+        { "title": "Área e perímetro do círculo", "file": "02-circulo-area-perimetro.js" },
+        { "title": "Fahrenheit para Celsius", "file": "03-fahrenheit-celsius.js" },
+        { "title": "Comparações entre três valores", "file": "04-comparacao-valores.js" },
+        { "title": "Desafio: triângulo, existe? Qual o tipo?", "file": "desafio-triangulo.js" }
+      ]
+    },
+    {
+      "title": "02 · Estrutura Condicional",
+      "folder": "02-estrutura-condicional",
+      "exercises": [
+        { "title": "Par ou ímpar para números positivos", "file": "01-par-ou-impar.js" },
+        { "title": "Aprovação de financiamento", "file": "02-financiamento.js" },
+        { "title": "Situação do aluno", "file": "03-situacao-aluno.js" },
+        { "title": "Programa Solidário", "file": "04-programa-solidario.js" },
+        { "title": "Cálculo do IMC", "file": "05-imc.js" },
+        { "title": "Desafio: três valores em ordens diferentes", "file": "desafio-ordenacao-tres-valores.js" }
+      ]
+    },
+    {
+      "title": "03 · Estrutura de Repetição",
+      "folder": "03-estrutura-repeticao",
+      "exercises": [
+        { "title": "Número primo", "file": "01-numero-primo.js" },
+        { "title": "Senha até acertar", "file": "02-validacao-senha.js" },
+        { "title": "Quadrante de vários pontos", "file": "03-quadrantes.js" },
+        { "title": "Pesquisa de produtos", "file": "04-pesquisa-produtos.js" },
+        { "title": "Evolução do salário de 2018 a 2023", "file": "05-reajuste-salarial.js" }
+      ]
+    },
+    {
+      "title": "04 · Funções",
+      "folder": "04-funcoes",
+      "exercises": [
+        { "title": "Par ou ímpar com função", "file": "01-par-ou-impar.js" },
+        { "title": "Fatorial com recursão", "file": "02-fatorial.js" },
+        { "title": "Sequência de Fibonacci", "file": "03-fibonacci.js" },
+        { "title": "Tabuada de 1 a 10", "file": "04-tabuada.js" },
+        { "title": "Três números em ordem decrescente", "file": "05-ordem-decrescente.js" }
+      ]
+    },
+    {
+      "title": "05 · Arrays (Vetores e Matrizes)",
+      "folder": "05-arrays",
+      "exercises": [
+        { "title": "Média da turma e alunos acima dela", "file": "01-media-turma.js" },
+        { "title": "Tabela de campeonato com ida e volta", "file": "02-tabela-campeonato.js" },
+        { "title": "Somas em uma matriz 3x3", "file": "03-somas-matriz.js" },
+        { "title": "Matriz sem negativos", "file": "04-matriz-sem-negativos.js" }
+      ]
+    },
+    {
+      "title": "06 · Encontrando o Menor Valor",
+      "folder": "06-menor-valor",
+      "exercises": [
+        { "title": "Professor com maior salário", "file": "01-maior-salario.js" },
+        { "title": "Estatísticas de 50 números aleatórios", "file": "02-estatisticas-aleatorias.js" },
+        { "title": "Alturas e médias por sexo", "file": "03-alturas.js" },
+        { "title": "Lucro das mercadorias", "file": "04-lucro-mercadorias.js" }
+      ]
+    },
+    {
+      "title": "07 · Selecionando e Ordenando",
+      "folder": "07-ordenacao",
+      "exercises": [
+        { "title": "Vetor em ordem crescente", "file": "01-ordenar-vetor.js" },
+        { "title": "Crescente e decrescente", "file": "02-crescente-decrescente.js" },
+        { "title": "Jogo da Mega-Sena", "file": "03-mega-sena.js" },
+        { "title": "20 aleatórios de 0 a 1000", "file": "04-ordenar-0-a-1000.js" },
+        { "title": "7 aleatórios de −200 a 200", "file": "05-ordenar-negativos.js" }
+      ]
+    }
+  ],
+  "finalProject": {
+    "title": "08 · Projeto Final: Jogo da Velha",
+    "folder": "08-projeto-final"
+  }
+}
