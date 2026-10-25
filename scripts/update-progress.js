@@ -146,7 +146,7 @@ function renderProgress({ lessons, finalProject }) {
       '',
       `### ${lesson.title}`,
       '',
-      '<details>',
+      '<details open>',
       `<summary>Ver exercícios · ${done}/${lesson.exercises.length}</summary>`,
       ''
     );
