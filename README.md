@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Descomplica VNT 4.0](https://img.shields.io/badge/Descomplica-VNT%204.0-6C3CE9?style=for-the-badge&logo=readthedocs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Descomplica VNT 4.0](https://img.shields.io/badge/Descomplica-VNT%204.0-D946EF?style=for-the-badge&labelColor=A855F7&logo=readthedocs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-20%2B-F472B6?style=for-the-badge&labelColor=A855F7&logo=nodedotjs&logoColor=white)
 
 **Lógica • Web • JavaScript**
 
@@ -37,17 +37,15 @@ A ideia não é transformar exercícios introdutórios em projetos complexos, e 
 
 ## Estrutura da trilha
 
-```mermaid
-flowchart LR
-    A["Lógica de Programação"] --> B["Introdução à Web"]
-    B --> C["JavaScript"]
-    C --> D["Próximos desafios"]
-
-    style A fill:#6C3CE9,color:#fff
-    style B fill:#2563EB,color:#fff
-    style C fill:#F7DF1E,color:#000
-    style D fill:#10B981,color:#fff
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/L%C3%B3gica%20de%20Programa%C3%A7%C3%A3o-A855F7?style=for-the-badge" alt="Lógica de Programação" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/Introdu%C3%A7%C3%A3o%20%C3%A0%20Web-C084FC?style=for-the-badge" alt="Introdução à Web" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/JavaScript-D946EF?style=for-the-badge" alt="JavaScript" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/Pr%C3%B3ximos%20desafios-F472B6?style=for-the-badge" alt="Próximos desafios" />
+</p>
 
 | Módulo | Conteúdo | Status |
 |--------|----------|--------|
@@ -86,59 +84,18 @@ A lista completa de exercícios de cada módulo está no README da pasta do mód
 
 ## Como trabalho cada exercício
 
-```mermaid
-flowchart LR
-    A["Aula"] --> B["Exercício"]
-    B --> C["Resolução"]
-    C --> D["O que quebra?"]
-    D --> E["Versão melhorada"]
-    E --> F["Aprendizado"]
+<p align="center">
+  <img src="https://img.shields.io/badge/Aula-A855F7?style=for-the-badge" alt="Aula" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/Exerc%C3%ADcio-A855F7?style=for-the-badge" alt="Exercício" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/Resolu%C3%A7%C3%A3o-A855F7?style=for-the-badge" alt="Resolução" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/O%20que%20quebra%3F-F472B6?style=for-the-badge" alt="O que quebra?" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/Vers%C3%A3o%20melhorada-D946EF?style=for-the-badge" alt="Versão melhorada" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/Aprendizado-EC4899?style=for-the-badge" alt="Aprendizado" />
+</p>
 
-    style A fill:#334155,color:#fff
-    style D fill:#6C3CE9,color:#fff
-    style F fill:#10B981,color:#fff
-```
-
-Depois de resolver o que foi pedido, testo o código com entradas que deveriam dar errado e ajusto até ele se comportar bem em todas elas. Cada exercício no README do módulo traz os casos que foram tratados.
-
----
-
-## Padrões de código
-
-- ES Modules (`import`) e `async/await`
-- `const` por padrão, `let` só quando o valor muda
-- Regras em constantes com nome (`MIN_GRADE`, `MAX_GRADE`), sem números soltos no código
-- Cálculos em funções puras, separados da leitura e da escrita no terminal
-- Validação de toda entrada do usuário, pedindo de novo quando o valor é inválido
-- Nomes de variáveis e funções em inglês, mensagens para o usuário em português
-- Commits no padrão [Conventional Commits](https://www.conventionalcommits.org/pt-br/), em português
-
----
-
-## Organização do repositório
-
-```text
-Descomplica-VNT-4.0-Trilha-Front-End/
-├── 01-logica-de-programacao/
-│   ├── 01-introducao-logica/
-│   ├── 02-estrutura-condicional/
-│   ├── 03-estrutura-repeticao/
-│   ├── 04-funcoes/
-│   ├── 05-arrays/
-│   ├── 06-menor-valor/
-│   ├── 07-ordenacao/
-│   ├── 08-projeto-final/
-│   └── README.md
-├── 02-introducao-web/        (em breve)
-├── 03-javascript/            (em breve)
-├── package.json
-└── README.md
-```
-
----
-
-<div align="center">
-
-Desenvolvido por **Paula Femina** · [GitHub](https://github.com/Paula-Thamyres)
-
-</div>
+Depois de resolver o que foi pedido, testo o código com entradas que deveriam dar
