@@ -26,37 +26,10 @@ Primeiro resolvo o que foi pedido. Depois me pergunto o que pode quebrar a lógi
 
 ## Índice
 
-- [Trilha do módulo](#trilha-do-módulo)
 - [Como rodar](#como-rodar)
 - [Exercícios](#exercícios)
 - [Projeto final](#projeto-final)
 - [Organização da pasta](#organização-da-pasta)
-
----
-
-## Trilha do módulo
-
-```mermaid
-flowchart LR
-    A("Introdução") --> B("Condicionais")
-    B --> C("Repetição")
-    C --> D("Funções")
-    D --> E("Arrays")
-    E --> F("Menor valor")
-    F --> G("Ordenação")
-    G --> H("Projeto final")
-
-    style A fill:#2E1065,stroke:#A78BFA,color:#fff
-    style B fill:#3B0764,stroke:#A78BFA,color:#fff
-    style C fill:#4C1D95,stroke:#A78BFA,color:#fff
-    style D fill:#5B21B6,stroke:#A78BFA,color:#fff
-    style E fill:#6D28D9,stroke:#C4B5FD,color:#fff
-    style F fill:#7C3AED,stroke:#C4B5FD,color:#fff
-    style G fill:#8B5CF6,stroke:#DDD6FE,color:#fff
-    style H fill:#A78BFA,stroke:#EDE9FE,color:#1E1B4B
-
-    linkStyle default stroke:#A78BFA,stroke-width:2px
-```
 
 ---
 
@@ -74,17 +47,17 @@ Troque o caminho pelo exercício que quiser rodar.
 
 ## Exercícios
 
-Clique em cada aula para ver os exercícios e os casos tratados.
+| Aula | Conceitos | Exercícios |
+|------|-----------|:----------:|
+| [01 · Introdução à Lógica de Programação](#01--introdução-à-lógica-de-programação) | ![entrada e saída](https://img.shields.io/badge/entrada%20e%20sa%C3%ADda-7C3AED?style=flat-square) ![variáveis](https://img.shields.io/badge/vari%C3%A1veis-7C3AED?style=flat-square) ![operadores](https://img.shields.io/badge/operadores-7C3AED?style=flat-square) ![conversão de tipos](https://img.shields.io/badge/convers%C3%A3o%20de%20tipos-7C3AED?style=flat-square) | 5 |
+| [02 · Estrutura Condicional](#02--estrutura-condicional) | ![if / else](https://img.shields.io/badge/if%20%2F%20else-7C3AED?style=flat-square) ![else if](https://img.shields.io/badge/else%20if-7C3AED?style=flat-square) ![switch](https://img.shields.io/badge/switch-7C3AED?style=flat-square) ![operadores lógicos](https://img.shields.io/badge/operadores%20l%C3%B3gicos-7C3AED?style=flat-square) | 6 |
+| [03 · Estrutura de Repetição](#03--estrutura-de-repetição) | ![while](https://img.shields.io/badge/while-7C3AED?style=flat-square) ![do...while](https://img.shields.io/badge/do...while-7C3AED?style=flat-square) ![for](https://img.shields.io/badge/for-7C3AED?style=flat-square) ![contadores e acumuladores](https://img.shields.io/badge/contadores%20e%20acumuladores-7C3AED?style=flat-square) | 5 |
+| [04 · Funções](#04--funções) | ![parâmetros](https://img.shields.io/badge/par%C3%A2metros-7C3AED?style=flat-square) ![return](https://img.shields.io/badge/return-7C3AED?style=flat-square) ![arrow functions](https://img.shields.io/badge/arrow%20functions-7C3AED?style=flat-square) ![recursão](https://img.shields.io/badge/recurs%C3%A3o-7C3AED?style=flat-square) | 5 |
+| [05 · Arrays (Vetores e Matrizes)](#05--arrays-vetores-e-matrizes) | ![vetores](https://img.shields.io/badge/vetores-7C3AED?style=flat-square) ![matrizes](https://img.shields.io/badge/matrizes-7C3AED?style=flat-square) ![map](https://img.shields.io/badge/map-7C3AED?style=flat-square) ![filter](https://img.shields.io/badge/filter-7C3AED?style=flat-square) ![reduce](https://img.shields.io/badge/reduce-7C3AED?style=flat-square) | 4 |
+| [06 · Encontrando o Menor Valor](#06--encontrando-o-menor-valor) | ![maior e menor](https://img.shields.io/badge/maior%20e%20menor-7C3AED?style=flat-square) ![médias](https://img.shields.io/badge/m%C3%A9dias-7C3AED?style=flat-square) ![números aleatórios](https://img.shields.io/badge/n%C3%BAmeros%20aleat%C3%B3rios-7C3AED?style=flat-square) | 4 |
+| [07 · Selecionando e Ordenando](#07--selecionando-e-ordenando) | ![sort](https://img.shields.io/badge/sort-7C3AED?style=flat-square) ![insertion sort](https://img.shields.io/badge/insertion%20sort-7C3AED?style=flat-square) ![selection sort](https://img.shields.io/badge/selection%20sort-7C3AED?style=flat-square) ![aleatórios sem repetição](https://img.shields.io/badge/aleat%C3%B3rios%20sem%20repeti%C3%A7%C3%A3o-7C3AED?style=flat-square) | 5 |
 
-<details>
-<summary><img src="https://img.shields.io/badge/01%20%C2%B7%20Introdu%C3%A7%C3%A3o%20%C3%A0%20L%C3%B3gica-5%20exerc%C3%ADcios-7C3AED?style=for-the-badge&labelColor=4C1D95" alt="01 · Introdução à Lógica de Programação · 5 exercícios" /></summary>
-
-<br>
-
-![entrada e saída](https://img.shields.io/badge/entrada%20e%20sa%C3%ADda-7C3AED?style=flat-square)
-![variáveis](https://img.shields.io/badge/vari%C3%A1veis-7C3AED?style=flat-square)
-![operadores](https://img.shields.io/badge/operadores-7C3AED?style=flat-square)
-![conversão de tipos](https://img.shields.io/badge/convers%C3%A3o%20de%20tipos-7C3AED?style=flat-square)
+### 01 · Introdução à Lógica de Programação
 
 | # | Exercício | Casos tratados |
 |---|-----------|----------------|
@@ -94,17 +67,7 @@ Clique em cada aula para ver os exercícios e os casos tratados.
 | 04 | [Comparações entre três valores](01-introducao-logica/04-comparacao-valores.js) | Entrada vazia, texto |
 | Desafio | [Triângulo: existe? Qual o tipo?](01-introducao-logica/desafio-triangulo.js) | Lados zero ou negativos, lados que não formam triângulo |
 
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/02%20%C2%B7%20Estrutura%20Condicional-6%20exerc%C3%ADcios-7C3AED?style=for-the-badge&labelColor=4C1D95" alt="02 · Estrutura Condicional · 6 exercícios" /></summary>
-
-<br>
-
-![if / else](https://img.shields.io/badge/if%20%2F%20else-7C3AED?style=flat-square)
-![else if](https://img.shields.io/badge/else%20if-7C3AED?style=flat-square)
-![switch](https://img.shields.io/badge/switch-7C3AED?style=flat-square)
-![operadores lógicos](https://img.shields.io/badge/operadores%20l%C3%B3gicos-7C3AED?style=flat-square)
+### 02 · Estrutura Condicional
 
 | # | Exercício | Casos tratados |
 |---|-----------|----------------|
@@ -115,17 +78,7 @@ Clique em cada aula para ver os exercícios e os casos tratados.
 | 05 | [Cálculo do IMC](02-estrutura-condicional/05-imc.js) | Peso ou altura zero ou negativos, altura digitada em centímetros |
 | Desafio | [Três valores em ordens diferentes](02-estrutura-condicional/desafio-ordenacao-tres-valores.js) | Opção inválida, valores repetidos |
 
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/03%20%C2%B7%20Estrutura%20de%20Repeti%C3%A7%C3%A3o-5%20exerc%C3%ADcios-7C3AED?style=for-the-badge&labelColor=4C1D95" alt="03 · Estrutura de Repetição · 5 exercícios" /></summary>
-
-<br>
-
-![while](https://img.shields.io/badge/while-7C3AED?style=flat-square)
-![do...while](https://img.shields.io/badge/do...while-7C3AED?style=flat-square)
-![for](https://img.shields.io/badge/for-7C3AED?style=flat-square)
-![contadores e acumuladores](https://img.shields.io/badge/contadores%20e%20acumuladores-7C3AED?style=flat-square)
+### 03 · Estrutura de Repetição
 
 | # | Exercício | Casos tratados |
 |---|-----------|----------------|
@@ -135,17 +88,7 @@ Clique em cada aula para ver os exercícios e os casos tratados.
 | 04 | [Pesquisa de produtos](03-estrutura-repeticao/04-pesquisa-produtos.js) | Código inválido, pesquisa encerrada sem nenhuma compra |
 | 05 | [Evolução do salário de 2018 a 2023](03-estrutura-repeticao/05-reajuste-salarial.js) | Arredondamento de centavos |
 
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/04%20%C2%B7%20Fun%C3%A7%C3%B5es-5%20exerc%C3%ADcios-7C3AED?style=for-the-badge&labelColor=4C1D95" alt="04 · Funções · 5 exercícios" /></summary>
-
-<br>
-
-![parâmetros](https://img.shields.io/badge/par%C3%A2metros-7C3AED?style=flat-square)
-![return](https://img.shields.io/badge/return-7C3AED?style=flat-square)
-![arrow functions](https://img.shields.io/badge/arrow%20functions-7C3AED?style=flat-square)
-![recursão](https://img.shields.io/badge/recurs%C3%A3o-7C3AED?style=flat-square)
+### 04 · Funções
 
 | # | Exercício | Casos tratados |
 |---|-----------|----------------|
@@ -155,18 +98,7 @@ Clique em cada aula para ver os exercícios e os casos tratados.
 | 04 | [Tabuada de 1 a 10](04-funcoes/04-tabuada.js) | Valor fora de 1 a 10, decimal |
 | 05 | [Três números em ordem decrescente](04-funcoes/05-ordem-decrescente.js) | Valores repetidos |
 
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/05%20%C2%B7%20Arrays%20%28Vetores%20e%20Matrizes%29-4%20exerc%C3%ADcios-7C3AED?style=for-the-badge&labelColor=4C1D95" alt="05 · Arrays (Vetores e Matrizes) · 4 exercícios" /></summary>
-
-<br>
-
-![vetores](https://img.shields.io/badge/vetores-7C3AED?style=flat-square)
-![matrizes](https://img.shields.io/badge/matrizes-7C3AED?style=flat-square)
-![map](https://img.shields.io/badge/map-7C3AED?style=flat-square)
-![filter](https://img.shields.io/badge/filter-7C3AED?style=flat-square)
-![reduce](https://img.shields.io/badge/reduce-7C3AED?style=flat-square)
+### 05 · Arrays (Vetores e Matrizes)
 
 | # | Exercício | Casos tratados |
 |---|-----------|----------------|
@@ -175,16 +107,7 @@ Clique em cada aula para ver os exercícios e os casos tratados.
 | 03 | [Somas em uma matriz 3x3](05-arrays/03-somas-matriz.js) | Entrada inválida em qualquer posição |
 | 04 | [Matriz sem negativos](05-arrays/04-matriz-sem-negativos.js) | Matriz original preservada |
 
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/06%20%C2%B7%20Encontrando%20o%20Menor%20Valor-4%20exerc%C3%ADcios-7C3AED?style=for-the-badge&labelColor=4C1D95" alt="06 · Encontrando o Menor Valor · 4 exercícios" /></summary>
-
-<br>
-
-![maior e menor](https://img.shields.io/badge/maior%20e%20menor-7C3AED?style=flat-square)
-![médias](https://img.shields.io/badge/m%C3%A9dias-7C3AED?style=flat-square)
-![números aleatórios](https://img.shields.io/badge/n%C3%BAmeros%20aleat%C3%B3rios-7C3AED?style=flat-square)
+### 06 · Encontrando o Menor Valor
 
 | # | Exercício | Casos tratados |
 |---|-----------|----------------|
@@ -193,17 +116,7 @@ Clique em cada aula para ver os exercícios e os casos tratados.
 | 03 | [Alturas e médias por sexo](06-menor-valor/03-alturas.js) | Grupo sem nenhuma pessoa de um dos sexos (divisão por zero) |
 | 04 | [Lucro das mercadorias](06-menor-valor/04-lucro-mercadorias.js) | Preço de compra zero, venda abaixo da compra (prejuízo) |
 
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/07%20%C2%B7%20Selecionando%20e%20Ordenando-5%20exerc%C3%ADcios-7C3AED?style=for-the-badge&labelColor=4C1D95" alt="07 · Selecionando e Ordenando · 5 exercícios" /></summary>
-
-<br>
-
-![sort](https://img.shields.io/badge/sort-7C3AED?style=flat-square)
-![insertion sort](https://img.shields.io/badge/insertion%20sort-7C3AED?style=flat-square)
-![selection sort](https://img.shields.io/badge/selection%20sort-7C3AED?style=flat-square)
-![aleatórios sem repetição](https://img.shields.io/badge/aleat%C3%B3rios%20sem%20repeti%C3%A7%C3%A3o-7C3AED?style=flat-square)
+### 07 · Selecionando e Ordenando
 
 | # | Exercício | Casos tratados |
 |---|-----------|----------------|
@@ -212,8 +125,6 @@ Clique em cada aula para ver os exercícios e os casos tratados.
 | 03 | [Jogo da Mega-Sena](07-ordenacao/03-mega-sena.js) | Números sem repetição, entre 1 e 60 |
 | 04 | [20 aleatórios de 0 a 1000](07-ordenacao/04-ordenar-0-a-1000.js) | Limites da faixa incluídos |
 | 05 | [7 aleatórios de −200 a 200](07-ordenacao/05-ordenar-negativos.js) | Ordenação correta com negativos |
-
-</details>
 
 ---
 
