@@ -1,24 +1,28 @@
 // Lê três lados e diz se formam um triângulo: (a + b) > c, (a + c) > b e (b + c) > a.
 // Se formarem, classifica em equilátero, isósceles ou escaleno.
-// Uso: node desafio-triangulo.js
+// Uso: node 05-desafio-triangulo.js
 
 import { createInterface } from 'node:readline';
 
 const LOCALE = 'pt-BR';
 const NUMBER_FORMAT = /^(\d+([.,]\d*)?|[.,]\d+)$/;
 
+// As contas são feitas com inteiros (lado × 1000) para não haver erro de arredondamento:
+// em JavaScript, 0.1 + 0.2 > 0.3 dá true, e 0,1, 0,2 e 0,3 seriam aceitos como triângulo.
 const MAX_DECIMAL_PLACES = 3;
 const SCALE = 10 ** MAX_DECIMAL_PLACES;
 const MAX_SIDE = 1_000_000;
 
 const SIDE_NAMES = ['a', 'b', 'c'];
 
+// Em cada regra, a soma dos dois primeiros lados precisa ser maior que o terceiro.
 const TRIANGLE_RULES = [
   ['a', 'b', 'c'],
   ['a', 'c', 'b'],
   ['b', 'c', 'a'],
 ];
 
+// Quantidade de medidas diferentes entre os três lados → tipo do triângulo.
 const TYPE_BY_DISTINCT_SIDES = { 1: 'equilátero', 2: 'isósceles', 3: 'escaleno' };
 
 function formatSide(units) {
