@@ -8,7 +8,7 @@
         { "title": "Área e perímetro do círculo", "file": "02-circulo-area-perimetro.js" },
         { "title": "Fahrenheit para Celsius", "file": "03-fahrenheit-celsius.js" },
         { "title": "Comparações entre três valores", "file": "04-comparacao-valores.js" },
-        { "title": "Desafio: triângulo, existe? Qual o tipo?", "file": "desafio-triangulo.js" }
+        { "title": "Desafio: triângulo, existe? Qual o tipo?", "file": "05-desafio-triangulo.js" }
       ]
     },
     {
@@ -20,7 +20,7 @@
         { "title": "Situação do aluno", "file": "03-situacao-aluno.js" },
         { "title": "Programa Solidário", "file": "04-programa-solidario.js" },
         { "title": "Cálculo do IMC", "file": "05-imc.js" },
-        { "title": "Desafio: três valores em ordens diferentes", "file": "desafio-ordenacao-tres-valores.js" }
+        { "title": "Desafio: três valores em ordens diferentes", "file": "06-desafio-ordenacao-tres-valores.js" }
       ]
     },
     {
