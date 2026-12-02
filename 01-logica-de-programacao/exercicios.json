@@ -8,7 +8,8 @@
         { "title": "Área e perímetro do círculo", "file": "02-circulo-area-perimetro.js" },
         { "title": "Fahrenheit para Celsius", "file": "03-fahrenheit-celsius.js" },
         { "title": "Comparações entre três valores", "file": "04-comparacao-valores.js" },
-        { "title": "Desafio: triângulo, existe? Qual o tipo?", "file": "05-desafio-triangulo.js" }
+        { "title": "Desafio: triângulo, existe? Qual o tipo?", "file": "05-desafio-triangulo.js" },
+        { "title": "Negação de valores lógicos", "file": "06-negacao-logica.js" }
       ]
     },
     {
