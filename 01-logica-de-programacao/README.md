@@ -50,11 +50,11 @@ Troque o caminho pelo exercício que quiser rodar.
 Esta seção é atualizada automaticamente por um [GitHub Action](../.github/workflows/progresso.yml) a cada push: o [script](../scripts/update-progress.js) confere quais exercícios já existem na pasta e marca o checklist.
 
 <!-- progresso:inicio -->
-**5 de 34 exercícios concluídos**
+**6 de 35 exercícios concluídos**
 
 | Aula | Progresso | Status |
 |------|-----------|--------|
-| [01 · Introdução à Lógica de Programação](#01--introdução-à-lógica-de-programação) | 🟪🟪🟪🟪🟪 5/5 | ![concluído](https://img.shields.io/badge/conclu%C3%ADdo-F472B6?style=flat-square) |
+| [01 · Introdução à Lógica de Programação](#01--introdução-à-lógica-de-programação) | 🟪🟪🟪🟪🟪🟪 6/6 | ![concluído](https://img.shields.io/badge/conclu%C3%ADdo-F472B6?style=flat-square) |
 | [02 · Estrutura Condicional](#02--estrutura-condicional) | ⬜⬜⬜⬜⬜⬜ 0/6 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
 | [03 · Estrutura de Repetição](#03--estrutura-de-repetição) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
 | [04 · Funções](#04--funções) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
@@ -66,13 +66,14 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 ### 01 · Introdução à Lógica de Programação
 
 <details open>
-<summary>Ver exercícios · 5/5</summary>
+<summary>Ver exercícios · 6/6</summary>
 
 - [x] [Média de três notas com o nome do aluno](01-introducao-logica/01-media-aluno.js)
 - [x] [Área e perímetro do círculo](01-introducao-logica/02-circulo-area-perimetro.js)
 - [x] [Fahrenheit para Celsius](01-introducao-logica/03-fahrenheit-celsius.js)
 - [x] [Comparações entre três valores](01-introducao-logica/04-comparacao-valores.js)
 - [x] [Desafio: triângulo, existe? Qual o tipo?](01-introducao-logica/05-desafio-triangulo.js)
+- [x] [Negação de valores lógicos](01-introducao-logica/06-negacao-logica.js)
 
 </details>
 
