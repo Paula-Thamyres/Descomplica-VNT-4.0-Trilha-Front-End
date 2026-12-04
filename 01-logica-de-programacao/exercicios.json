@@ -9,7 +9,9 @@
         { "title": "Fahrenheit para Celsius", "file": "03-fahrenheit-celsius.js" },
         { "title": "Comparações entre três valores", "file": "04-comparacao-valores.js" },
         { "title": "Desafio: triângulo, existe? Qual o tipo?", "file": "05-desafio-triangulo.js" },
-        { "title": "Negação de valores lógicos", "file": "06-negacao-logica.js" }
+        { "title": "Negação de valores lógicos", "file": "06-negacao-logica.js" },
+        { "title": "Média aritmética de dois valores", "file": "07-media-aritmetica.js" },
+        { "title": "Quatro operações com dois números", "file": "08-quatro-operacoes.js" }
       ]
     },
     {
