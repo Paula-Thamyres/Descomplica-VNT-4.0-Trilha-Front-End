@@ -5,12 +5,20 @@ import { stdin as input, stdout as output } from 'node:process';
 
 const MIN_GRADE = 0;
 const MAX_GRADE = 10;
+const LOCALE = 'pt-BR';
+const DECIMAL_PLACES = 2;
 
 const calculateAverage = (grades) =>
   grades.reduce((sum, grade) => sum + grade, 0) / grades.length;
 
 const isValidGrade = (grade) =>
   Number.isFinite(grade) && grade >= MIN_GRADE && grade <= MAX_GRADE;
+
+const formatAverage = (average) =>
+  average.toLocaleString(LOCALE, {
+    minimumFractionDigits: DECIMAL_PLACES,
+    maximumFractionDigits: DECIMAL_PLACES,
+  });
 
 async function askStudentName(rl) {
   while (true) {
@@ -49,7 +57,7 @@ try {
 
   const average = calculateAverage(grades);
 
-  console.log(`A média de ${studentName} é: ${average.toFixed(2)}`);
+  console.log(`A média de ${studentName} é: ${formatAverage(average)}`);
 } finally {
   rl.close();
 }
