@@ -12,6 +12,16 @@ const calculateAverage = (grades) =>
 const isValidGrade = (grade) =>
   Number.isFinite(grade) && grade >= MIN_GRADE && grade <= MAX_GRADE;
 
+async function askStudentName(rl) {
+  while (true) {
+    const studentName = (await rl.question('Informe o nome do aluno: ')).trim();
+
+    if (studentName !== '') return studentName;
+
+    console.log('O nome não pode ficar vazio.');
+  }
+}
+
 async function askGrade(rl, position) {
   while (true) {
     const answer = (await rl.question(`Informe a ${position} nota: `))
@@ -30,7 +40,7 @@ async function askGrade(rl, position) {
 const rl = readline.createInterface({ input, output });
 
 try {
-  const studentName = (await rl.question('Informe o nome do aluno: ')).trim();
+  const studentName = await askStudentName(rl);
 
   const grades = [];
   for (const position of ['primeira', 'segunda', 'terceira']) {
