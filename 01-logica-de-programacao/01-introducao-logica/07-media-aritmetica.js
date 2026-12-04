@@ -1,7 +1,5 @@
 //Faça um programa que leia dois valores numéricos e calcule e exiba a sua média aritmética
 
-// Faça um programa que leia dois valores numéricos, calcule e exiba a sua média aritmética
-
 import { createInterface } from 'node:readline/promises';
 
 const terminal = createInterface({ input: process.stdin, output: process.stdout });
