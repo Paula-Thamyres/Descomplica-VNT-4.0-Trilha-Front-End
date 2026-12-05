@@ -50,12 +50,12 @@ Troque o caminho pelo exercício que quiser rodar.
 Esta seção é atualizada automaticamente por um [GitHub Action](../.github/workflows/progresso.yml) a cada push: o [script](../scripts/update-progress.js) confere quais exercícios já existem na pasta e marca o checklist.
 
 <!-- progresso:inicio -->
-**9 de 38 exercícios concluídos**
+**9 de 44 exercícios concluídos**
 
 | Aula | Progresso | Status |
 |------|-----------|--------|
 | [01 · Introdução à Lógica de Programação](#01--introdução-à-lógica-de-programação) | 🟪🟪🟪🟪🟪🟪🟪🟪🟪 9/9 | ![concluído](https://img.shields.io/badge/conclu%C3%ADdo-F472B6?style=flat-square) |
-| [02 · Estrutura Condicional](#02--estrutura-condicional) | ⬜⬜⬜⬜⬜⬜ 0/6 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
+| [02 · Estrutura Condicional](#02--estrutura-condicional) | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 0/12 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
 | [03 · Estrutura de Repetição](#03--estrutura-de-repetição) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
 | [04 · Funções](#04--funções) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
 | [05 · Arrays (Vetores e Matrizes)](#05--arrays-vetores-e-matrizes) | ⬜⬜⬜⬜ 0/4 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
@@ -83,8 +83,14 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 ### 02 · Estrutura Condicional
 
 <details open>
-<summary>Ver exercícios · 0/6</summary>
+<summary>Ver exercícios · 0/12</summary>
 
+- [ ] Analisador de idade
+- [ ] Viagem para a Europa
+- [ ] Viagem para a Europa ou pelo Brasil
+- [ ] Área do círculo com raio positivo
+- [ ] Decisão de viagem pelo saldo
+- [ ] Categoria do atleta
 - [ ] Par ou ímpar para números positivos
 - [ ] Aprovação de financiamento
 - [ ] Situação do aluno
