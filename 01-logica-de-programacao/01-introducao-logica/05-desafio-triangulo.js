@@ -1,121 +1,46 @@
-// Lê três lados e diz se formam um triângulo: (a + b) > c, (a + c) > b e (b + c) > a.
-// Se formarem, classifica em equilátero, isósceles ou escaleno.
-// Uso: node 05-desafio-triangulo.js
+// Leia três lados, diga se formam um triângulo e, se formarem, qual é o tipo
 
-import { createInterface } from 'node:readline';
+import { createInterface } from 'node:readline/promises';
 
-const LOCALE = 'pt-BR';
-const NUMBER_FORMAT = /^(\d+([.,]\d*)?|[.,]\d+)$/;
+const SIGNIFICANT_DIGITS = 15;
 
-// As contas são feitas com inteiros (lado × 1000) para não haver erro de arredondamento:
-// em JavaScript, 0.1 + 0.2 > 0.3 dá true, e 0,1, 0,2 e 0,3 seriam aceitos como triângulo.
-const MAX_DECIMAL_PLACES = 3;
-const SCALE = 10 ** MAX_DECIMAL_PLACES;
-const MAX_SIDE = 1_000_000;
+const terminal = createInterface({ input: process.stdin, output: process.stdout });
 
-const SIDE_NAMES = ['a', 'b', 'c'];
+async function askSide(question) {
+  while (true) {
+    const answer = (await terminal.question(question)).trim().replace(',', '.');
+    const side = Number(answer);
 
-// Em cada regra, a soma dos dois primeiros lados precisa ser maior que o terceiro.
-const TRIANGLE_RULES = [
-  ['a', 'b', 'c'],
-  ['a', 'c', 'b'],
-  ['b', 'c', 'a'],
-];
-
-// Quantidade de medidas diferentes entre os três lados → tipo do triângulo.
-const TYPE_BY_DISTINCT_SIDES = { 1: 'equilátero', 2: 'isósceles', 3: 'escaleno' };
-
-function formatSide(units) {
-  return (units / SCALE).toLocaleString(LOCALE, { maximumFractionDigits: MAX_DECIMAL_PLACES });
-}
-
-function parseSide(text) {
-  const value = text.trim();
-
-  if (value === '') return { error: 'Digite a medida do lado.' };
-  if (value.startsWith('-')) return { error: 'O lado não pode ser negativo.' };
-  if (!NUMBER_FORMAT.test(value)) {
-    return { error: `"${value}" não é um número válido. Use, por exemplo, 3 ou 2,5.` };
-  }
-
-  const decimals = value.split(/[.,]/)[1] ?? '';
-  if (decimals.length > MAX_DECIMAL_PLACES) {
-    return { error: `Use no máximo ${MAX_DECIMAL_PLACES} casas decimais.` };
-  }
-
-  const side = Number(value.replace(',', '.'));
-
-  if (side === 0) return { error: 'O lado precisa ser maior que zero.' };
-  if (side > MAX_SIDE) {
-    return { error: `O lado pode ser no máximo ${MAX_SIDE.toLocaleString(LOCALE)}.` };
-  }
-
-  return { units: Math.round(side * SCALE) };
-}
-
-function findBrokenRule(sides) {
-  return TRIANGLE_RULES.find(([first, second, third]) => sides[first] + sides[second] <= sides[third]);
-}
-
-function classifyTriangle(sides) {
-  const distinctSides = new Set(Object.values(sides)).size;
-  return TYPE_BY_DISTINCT_SIDES[distinctSides];
-}
-
-function describeResult(sides) {
-  const brokenRule = findBrokenRule(sides);
-
-  if (brokenRule) {
-    const [first, second, third] = brokenRule;
-    const [firstValue, secondValue, thirdValue] = brokenRule.map((name) => formatSide(sides[name]));
-
-    return (
-      `Não formam um triângulo, porque ${first} + ${second} não é maior que ${third} ` +
-      `(${firstValue} + ${secondValue} ≤ ${thirdValue}).`
-    );
-  }
-
-  return `Formam um triângulo ${classifyTriangle(sides)}.`;
-}
-
-async function askSide(terminal, lines, name) {
-  terminal.setPrompt(`Digite o lado ${name}: `);
-  terminal.prompt();
-
-  for (let line = await lines.next(); !line.done; line = await lines.next()) {
-    const { units, error } = parseSide(line.value);
-    if (!error) return units;
-
-    console.log(error);
-    terminal.prompt();
-  }
-
-  return null;
-}
-
-async function main() {
-  const terminal = createInterface({ input: process.stdin, output: process.stdout });
-  const lines = terminal[Symbol.asyncIterator]();
-
-  try {
-    const sides = {};
-
-    for (const name of SIDE_NAMES) {
-      const units = await askSide(terminal, lines, name);
-
-      if (units === null) {
-        console.error('\nA entrada terminou antes dos três lados. Encerrando.');
-        process.exitCode = 1;
-        return;
-      }
-
-      sides[name] = units;
+    if (Number.isFinite(side) && side > 0) {
+      return side;
     }
 
-    console.log(`\n${describeResult(sides)}`);
-  } finally {
-    terminal.close();
+    console.log('Valor inválido. Digite um número maior que zero.');
   }
 }
 
-main();
+// Arredonda a soma para que 0,1 + 0,2 não seja considerado maior que 0,3
+function isSumGreater(first, second, third) {
+  return Number((first + second).toPrecision(SIGNIFICANT_DIGITS)) > third;
+}
+
+function isTriangle(a, b, c) {
+  return isSumGreater(a, b, c) && isSumGreater(a, c, b) && isSumGreater(b, c, a);
+}
+
+function getTriangleType(a, b, c) {
+  if (a === b && b === c) return 'equilátero';
+  if (a === b || a === c || b === c) return 'isósceles';
+  return 'escaleno';
+}
+
+const a = await askSide('Informe o lado a: ');
+const b = await askSide('Informe o lado b: ');
+const c = await askSide('Informe o lado c: ');
+terminal.close();
+
+console.log(
+  isTriangle(a, b, c)
+    ? `Os lados formam um triângulo ${getTriangleType(a, b, c)}.`
+    : 'Os lados não formam um triângulo.'
+);
