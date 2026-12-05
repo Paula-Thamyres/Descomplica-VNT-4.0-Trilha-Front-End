@@ -50,12 +50,12 @@ Troque o caminho pelo exercício que quiser rodar.
 Esta seção é atualizada automaticamente por um [GitHub Action](../.github/workflows/progresso.yml) a cada push: o [script](../scripts/update-progress.js) confere quais exercícios já existem na pasta e marca o checklist.
 
 <!-- progresso:inicio -->
-**19 de 44 exercícios concluídos**
+**20 de 44 exercícios concluídos**
 
 | Aula | Progresso | Status |
 |------|-----------|--------|
 | [01 · Introdução à Lógica de Programação](#01--introdução-à-lógica-de-programação) | 🟪🟪🟪🟪🟪🟪🟪🟪🟪 9/9 | ![concluído](https://img.shields.io/badge/conclu%C3%ADdo-F472B6?style=flat-square) |
-| [02 · Estrutura Condicional](#02--estrutura-condicional) | 🟪🟪🟪🟪🟪🟪🟪🟪🟪🟪⬜⬜ 10/12 | ![em andamento](https://img.shields.io/badge/em%20andamento-A855F7?style=flat-square) |
+| [02 · Estrutura Condicional](#02--estrutura-condicional) | 🟪🟪🟪🟪🟪🟪🟪🟪🟪🟪🟪⬜ 11/12 | ![em andamento](https://img.shields.io/badge/em%20andamento-A855F7?style=flat-square) |
 | [03 · Estrutura de Repetição](#03--estrutura-de-repetição) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
 | [04 · Funções](#04--funções) | ⬜⬜⬜⬜⬜ 0/5 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
 | [05 · Arrays (Vetores e Matrizes)](#05--arrays-vetores-e-matrizes) | ⬜⬜⬜⬜ 0/4 | ![a fazer](https://img.shields.io/badge/a%20fazer-52525B?style=flat-square) |
@@ -83,7 +83,7 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 ### 02 · Estrutura Condicional
 
 <details open>
-<summary>Ver exercícios · 10/12</summary>
+<summary>Ver exercícios · 11/12</summary>
 
 - [x] [Analisador de idade](02-estrutura-condicional/01-analisador-idade.js)
 - [x] [Viagem para a Europa](02-estrutura-condicional/02-viagem-europa.js)
@@ -95,7 +95,7 @@ Esta seção é atualizada automaticamente por um [GitHub Action](../.github/wor
 - [x] [Aprovação de financiamento](02-estrutura-condicional/08-financiamento.js)
 - [x] [Situação do aluno](02-estrutura-condicional/09-situacao-aluno.js)
 - [x] [Programa Solidário](02-estrutura-condicional/10-programa-solidario.js)
-- [ ] Cálculo do IMC
+- [x] [Cálculo do IMC](02-estrutura-condicional/11-imc.js)
 - [ ] Desafio: três valores em ordens diferentes
 
 </details>
