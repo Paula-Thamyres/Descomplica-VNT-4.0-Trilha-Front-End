@@ -4,7 +4,7 @@
 
 ![Descomplica VNT 4.0](https://img.shields.io/badge/Descomplica-VNT%204.0-D946EF?style=for-the-badge&labelColor=A855F7&logo=readthedocs&logoColor=white)
 ![Módulo 01](https://img.shields.io/badge/Módulo-01%20·%20Lógica-F472B6?style=for-the-badge&labelColor=D946EF)
-![Node.js](https://img.shields.io/badge/Node.js-22%2B%2B-F472B6?style=for-the-badge&labelColor=A855F7&logo=nodedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-20%2B-F472B6?style=for-the-badge&labelColor=A855F7&logo=nodedotjs&logoColor=white)
 
 **Variáveis • Condicionais • Repetição • Funções • Arrays • Ordenação**
 
