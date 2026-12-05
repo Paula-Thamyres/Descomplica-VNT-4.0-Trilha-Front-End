@@ -19,12 +19,18 @@
       "title": "02 · Estrutura Condicional",
       "folder": "02-estrutura-condicional",
       "exercises": [
-        { "title": "Par ou ímpar para números positivos", "file": "01-par-ou-impar.js" },
-        { "title": "Aprovação de financiamento", "file": "02-financiamento.js" },
-        { "title": "Situação do aluno", "file": "03-situacao-aluno.js" },
-        { "title": "Programa Solidário", "file": "04-programa-solidario.js" },
-        { "title": "Cálculo do IMC", "file": "05-imc.js" },
-        { "title": "Desafio: três valores em ordens diferentes", "file": "06-desafio-ordenacao-tres-valores.js" }
+        { "title": "Analisador de idade", "file": "01-analisador-idade.js" },
+        { "title": "Viagem para a Europa", "file": "02-viagem-europa.js" },
+        { "title": "Viagem para a Europa ou pelo Brasil", "file": "03-viagem-europa-ou-brasil.js" },
+        { "title": "Área do círculo com raio positivo", "file": "04-area-circulo.js" },
+        { "title": "Decisão de viagem pelo saldo", "file": "05-decisao-viagem.js" },
+        { "title": "Categoria do atleta", "file": "06-categoria-atleta.js" },
+        { "title": "Par ou ímpar para números positivos", "file": "07-par-ou-impar.js" },
+        { "title": "Aprovação de financiamento", "file": "08-financiamento.js" },
+        { "title": "Situação do aluno", "file": "09-situacao-aluno.js" },
+        { "title": "Programa Solidário", "file": "10-programa-solidario.js" },
+        { "title": "Cálculo do IMC", "file": "11-imc.js" },
+        { "title": "Desafio: três valores em ordens diferentes", "file": "12-desafio-ordenacao-tres-valores.js" }
       ]
     },
     {
